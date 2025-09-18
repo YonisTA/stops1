@@ -5,7 +5,7 @@ A3,Pave,-18.917238,47.545947
 A4,Sampanana - Ampasinimalo,-18.917243,47.542876
 A5,Buffare - Ampasinimalo,-18.91652,47.541181
 A6,Shoprite - Ampasinimalo,-18.915292,47.539078
-A7,Scave - Antsakaviro,-18,911978,47,536554
+A7,Scave - Antsakaviro,-18.911978,47.536554
 A8,Mascotte - Antsahabe,-18.913922,47.533714
 A9,Ambohijatovo,-18.911164,47.528974
 A10,Anosy,-18.917994,47.522038
@@ -18,7 +18,7 @@ A16,Cenam - 67ha,-18.913478,47.508826
 A17,Anatihazo - 67ha,-18.912557,47.508903
 A18,Garage - 67ha Sud,-18.910613,47.508214
 A19,Vatobe - 67ha,-18.904845,47.506385
-A20,Trente - 67ha,-18,910433,47,505854
+A20,Trente - 67ha,-18.910433,47.505854
 A21,Terminus 119 - 67ha,-18.905079,47.508938
 B1,Terminus 119 - 67ha,-18.905079,47.508938
 B2,Ambodinisotry - 67ha,-18.908885,47.508863
