@@ -1,0 +1,109 @@
+stop_id,stop_name,stop_lat,stop_lon
+A1,Terminus 119 - Ankatso,-18.914982,47.549432
+A2,Akondro,-18.916885,47.547267
+A3,Pave,-18.917238,47.545947
+A4,Sampanana - Ampasinimalo,-18.917243,47.542876
+A5,Buffare - Ampasinimalo,-18.91652,47.541181
+A6,Shoprite - Ampasinimalo,-18.915292,47.539078
+A7,Scave - Antsakaviro,-18,911978,47,536554
+A8,Mascotte - Antsahabe,-18.913922,47.533714
+A9,Ambohijatovo,-18.911164,47.528974
+A10,Anosy,-18.917994,47.522038
+A11,Tribunal - Anosy,-18.916266,47.519498
+A12,Carlton,-18.914406,47.518667
+A13,Fiaro - Ampefiloha,-18.912447,47.517988
+A14,Garage - Ampefiloha,-18.916385,47.513106
+A15,Andavamamba,-18.916388,47.509807
+A16,Cenam - 67ha,-18.913478,47.508826
+A17,Anatihazo - 67ha,-18.912557,47.508903
+A18,Garage - 67ha Sud,-18.910613,47.508214
+A19,Vatobe - 67ha,-18.904845,47.506385
+A20,Trente - 67ha,-18,910433,47,505854
+A21,Terminus 119 - 67ha,-18.905079,47.508938
+B1,Terminus 119 - 67ha,-18.905079,47.508938
+B2,Ambodinisotry - 67ha,-18.908885,47.508863
+B3,Jirama - Cenam,-18.915827,47.508198
+B4,Andavamamba,-18.91653,47.510422
+B5,Complexe - Ampefiloha,-18.915579,47.514295
+B6,Fiaro - Ampefiloha,-18.912876,47.517658
+B7,Radio - Anosy,-18.915231,47.518487
+B8,Mahamasina,-18.917928,47.524034
+B9,Ambohijatovo,-18.911625,47.528384
+B10,Fisa - Antsahabe,-18.913574,47.535143
+B11,Gazety - Akorahotra,-18.913873,47.537541
+B12,Buffare - Ampasanimalo,-18.916441,47.540717
+B13,Sampanana - Ampasanimalo,-18.917319,47.542734
+B14,Tamboho - Ampasanimalo,-18.917573,47.543743
+B15,Pave,-18.917355,47.545824
+B16,Akondro - Tsiadana,-18.916954,47.547358
+B17,Terminus 119 - Ankatso,-18.914982,47.549432
+C1,Terminus 128 - Ankatso,-18.914731,47.549499
+C2,Akondro - Tsiadana,-18.916885,47.547267
+C3,Pave,-18.917238,47.545947
+C4,Sampanana - Ampasanimalo,-18.917243,47.542876
+C5,Buffare - Ampasanimalo,-18.91652,47.541181
+C6,Shoprite - Ampasinimalo,-18.915292,47.539078
+C7,Scave - Antsakaviro,-18.911978,47.536554
+C8,Mascotte - Antsahabe,-18.913922,47.533714
+C9,Ambohijatovo,-18.911164,47.528974
+C10,Terminus 128 - Mahamasina,-18.918725,47.52431
+D1,Terminus 128 - Mahamasina,-18.918725,47.52431
+D2,Ambohijatovo,-18.911625,47.528384
+D3,Fisa - Antsahabe,-18.913574,47.535143
+D4,Gazety - Akorahotra,-18.913873,47.537541
+D5,Buffare - Ampasanimalo,-18.916441,47.540717
+D6,Sampanana - Ampasanimalo,-18.917319,47.542734
+D7,Tamboho - Ampasanimalo,-18.917573,47.543743
+D8,Pave,-18.917355,47.545824
+D9,Akondro - Tsiadana,-18.916954,47.547358
+D10,Terminus 128 - Ankatso,-18.914982,47.549432
+E1,Terminus 128 - Ankatso,-18.914731,47.549499
+E2,Akondro - Tsiadana,-18.916885,47.547267
+E3,Pave,-18.917238,47.545947
+E4,Sampanana - Ampasanimalo,-18.917243,47.542876
+E5,Buffare - Ampasanimalo,-18.917007,47.540867
+E6,Pharmacie - Ambanidia,-18.916822,47.537694
+E7,Pompe - Ambanidia,-18.918413,47.537791
+E8,Ambanidia,-18.920285,47.536806
+E9,Epp - Ambanidia,-18.92069,47.536717
+E10,Volasariaka,-18.922746,47.536552
+E11,Fiangonana - Manakambahiny,-18.92333,47.537021
+E12,Fokontany - Manakambahiny - Miandrivazo,-18.924228,47.537295
+E13,Quartz - Manakambahiny,-18.925499,47.537456
+E14,Shell - Manakambahiny,-18.927703,47.536836
+E15,Totohabato - Manakambahiny,-18.928804,47.537658
+E16,Cite - Manakambahiny,-18.930631,47.536926
+E17,Manakambahiny,-18.93101,47.536494
+E18,306 - Manakambahiny,-18.9334,47.535109
+E19,Maroroho,-18.935704,47.532882
+E20,Tsimbazaza,-18.935206,47.528505
+E21,Parc - Tsimbazaza,-18.930754,47.5278
+E22,Fivondronana,-18.927083,47.528628
+E23,Ecole Normal - Mahamasina,-18.921445,47.527655
+E24,Saint Joseph - Mahamasina,-18.917728,47.528057
+E25,Terminus 128 - Tsimbazaza - Mahamasina,-18.918819,47.524275
+F1,Terminus 128 - Tsimbazaza - Mahamasina,-18.918819,47.524275
+F2,GerbOR - Mahamasina,-18.921491,47.526566
+F3,Fivondronana - Tsimbazaza,-18.926642,47.527773
+F4,Parc - Tsimbazaza,-18.930467,47.527809
+F5,Tsimbazaza,-18.935277,47.528486
+F6,Maroroho,-18.93568,47.532579
+F7,306 - Manakambahiny,-18.933871,47.534488
+F8,Manakambahiny,-18.93101,47.536494
+F9,Cite - Manakambahiny,-18.930631,47.536926
+F10,Totohabato - Manakambahiny,-18.928804,47.537658
+F11,Shell - Manakambahiny,-18.927703,47.536836
+F12,Quartz - Manakambahiny,-18.925593,47.537474
+F13,Fiangonana - Manakambahiny,-18.923328,47.537085
+F14,Volasariaka,-18.922703,47.536595
+F15,Tsena - Ambanidia,-18.919392,47.538241
+F16,Pompe - Ambanidia,-18.918413,47.537791
+F17,Pharmacie - Ankorahotra - Ambanidia,-18.916182,47.537415
+F18,Gazety - Akorahotra,-18.913863,47.537555
+F19,Buffare - Ampasanimalo,-18.916421,47.540706
+F20,Sampanana - Ampasanimalo,-18.917301,47.542726
+F21,Tamboho - Ampasanimalo,-18.917568,47.543727
+F22,Pave,-18.91735,47.545789
+F23,Akondro - Tsiadana,-18.916969,47.547313
+F24,Terminus 128 - Ankatso,-18.914731,47.549499
+
